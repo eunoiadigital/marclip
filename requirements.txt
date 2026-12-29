@@ -1,0 +1,5 @@
+customtkinter>=5.2.2
+yt-dlp>=2024.8.6
+faster-whisper>=1.0.3
+imageio-ffmpeg>=0.5.1
+pyinstaller>=6.10.0
